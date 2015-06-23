@@ -2,7 +2,6 @@
 
 ## AHK-Script-Manager
 ----
-----
   管理以下所有脚本的启动、停止、重载。
 
 ##   快捷键
@@ -19,8 +18,7 @@
 
 ## 常驻脚本
 ----
-----
-  == _AHK帮助.ahk_ ==
+###   == _AHK帮助.ahk_ ==
   一键启动AHK帮助文件，并检索剪切板中的内容。
 
   我用了中文文档替换安装目录的英文文档。中文文档下载地址http://sourceforge.net/projects/ahkcn/
@@ -30,10 +28,10 @@
 
 ----
 
-  == _CMD.ahk_ ==
+##   CMD.ahk
   更改CMD的一些行为。
 
-  ==== 快捷键 ====
+###   快捷键
   Ctrl + L:	仿Linux Term下Ctrl+L的清屏行为
 
   Ctrl + V:	CMD窗口粘贴
