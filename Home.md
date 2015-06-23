@@ -1,12 +1,11 @@
-Welcome to the AHK-Script-Manager wiki!
 #summary 脚本功能描述
 
-= AHK Script Manager =
+= AHK-Script-Manager =
 ----
 ----
   管理以下所有脚本的启动、停止、重载。
 
-  ==== 快捷键 ====
+###   快捷键
   Ctrl + Alt + A: 关闭所有脚本
 
   Ctrl + Alt + 中键: 唤出"重载脚本"菜单
