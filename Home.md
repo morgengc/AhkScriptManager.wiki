@@ -1,6 +1,6 @@
 #summary 脚本功能描述
 
-= AHK-Script-Manager =
+### AHK-Script-Manager
 ----
 ----
   管理以下所有脚本的启动、停止、重载。
@@ -17,7 +17,7 @@
   备注：先按Ctrl再按Alt似乎有问题，需要先按Alt再按Ctrl。
 
 
-= 常驻脚本 =
+### 常驻脚本
 ----
 ----
   == _AHK帮助.ahk_ ==
